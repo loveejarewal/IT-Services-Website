@@ -1,0 +1,315 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Brand Colors */
+    --color-primary: #1E3A8A; /* blue-800 - Deep authority, executive trust foundation */
+    --color-primary-foreground: #FFFFFF; /* white */
+    --color-secondary: #3B82F6; /* blue-500 - Innovation accent, forward-thinking energy */
+    --color-secondary-foreground: #FFFFFF; /* white */
+    --color-accent: #F59E0B; /* amber-500 - Strategic highlights, call-to-action prominence */
+    --color-accent-foreground: #FFFFFF; /* white */
+    
+    /* Background & Surface */
+    --color-background: #FAFAFA; /* gray-50 - Clean canvas, professional reading environment */
+    --color-foreground: #111827; /* gray-900 - Extended reading, maximum comprehension */
+    --color-surface: #FFFFFF; /* white - Content elevation, subtle depth creation */
+    --color-card: #FFFFFF; /* white */
+    --color-card-foreground: #111827; /* gray-900 */
+    --color-popover: #FFFFFF; /* white */
+    --color-popover-foreground: #111827; /* gray-900 */
+    
+    /* Text Hierarchy */
+    --color-muted: #F3F4F6; /* gray-100 */
+    --color-muted-foreground: #6B7280; /* gray-500 - Clear hierarchy, supporting information */
+    
+    /* Interactive Elements */
+    --color-border: #E5E7EB; /* gray-200 */
+    --color-input: #FFFFFF; /* white */
+    --color-ring: #3B82F6; /* blue-500 */
+    
+    /* Status Colors */
+    --color-success: #10B981; /* emerald-500 - Achievement confirmation, positive progress */
+    --color-success-foreground: #FFFFFF; /* white */
+    --color-warning: #F59E0B; /* amber-500 - Important attention, strategic urgency */
+    --color-warning-foreground: #FFFFFF; /* white */
+    --color-error: #EF4444; /* red-500 - Helpful correction, supportive guidance */
+    --color-error-foreground: #FFFFFF; /* white */
+    --color-destructive: #EF4444; /* red-500 */
+    --color-destructive-foreground: #FFFFFF; /* white */
+    
+    /* Brand Specific Colors */
+    --color-brand-navy: #1B365D; /* Deep navy blue expressing enterprise trust */
+    --color-brand-strategic: #2E5984; /* Strategic blue supporting brand narrative */
+    --color-conversion-accent: #FF6B35; /* Strategic orange creating conversion urgency */
+    --color-trust-builder: #4A90A4; /* Calming blue-gray establishing credibility */
+    
+    /* Spacing & Layout */
+    --spacing-xs: 0.5rem; /* 8px */
+    --spacing-sm: 0.75rem; /* 12px */
+    --spacing-md: 1rem; /* 16px */
+    --spacing-lg: 1.5rem; /* 24px */
+    --spacing-xl: 2rem; /* 32px */
+    --spacing-2xl: 3rem; /* 48px */
+    --spacing-3xl: 4rem; /* 64px */
+    --spacing-4xl: 6rem; /* 96px */
+    
+    /* Typography Scale */
+    --font-size-xs: 0.75rem; /* 12px */
+    --font-size-sm: 0.875rem; /* 14px */
+    --font-size-base: 1rem; /* 16px */
+    --font-size-lg: 1.125rem; /* 18px */
+    --font-size-xl: 1.25rem; /* 20px */
+    --font-size-2xl: 1.5rem; /* 24px */
+    --font-size-3xl: 1.875rem; /* 30px */
+    --font-size-4xl: 2.25rem; /* 36px */
+    --font-size-5xl: 3rem; /* 48px */
+    --font-size-6xl: 3.75rem; /* 60px */
+    
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    --shadow-brand: 0 4px 16px rgba(27, 54, 93, 0.08);
+    --shadow-brand-lg: 0 8px 32px rgba(27, 54, 93, 0.12);
+    
+    /* Border Radius */
+    --radius-sm: 0.25rem; /* 4px */
+    --radius-md: 0.375rem; /* 6px */
+    --radius-lg: 0.5rem; /* 8px */
+    --radius-xl: 0.75rem; /* 12px */
+    --radius-2xl: 1rem; /* 16px */
+    
+    /* Transitions */
+    --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-normal: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-slow: 600ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  }
+  
+  .font-mono {
+    font-family: 'JetBrains Mono', 'Fira Code', 'Monaco', 'Cascadia Code', 'Roboto Mono', monospace;
+  }
+}
+
+@layer components {
+  /* Brand Typography Classes */
+  .text-brand-headline {
+    @apply text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight;
+  }
+  
+  .text-brand-subheadline {
+    @apply text-xl md:text-2xl lg:text-3xl font-semibold text-foreground leading-snug;
+  }
+  
+  .text-brand-body {
+    @apply text-base md:text-lg text-muted-foreground leading-relaxed;
+  }
+  
+  .text-brand-caption {
+    @apply text-sm text-muted-foreground leading-normal;
+  }
+  
+  /* Brand Button Styles */
+.btn-brand-primary  {
+    @apply bg-primary text-primary-foreground focus:ring-2 focus:ring-primary focus:ring-offset-2;
+    @apply px-6 py-3 rounded-lg font-semibold transition-all duration-300;
+    @apply shadow-md hover:shadow-lg hover:-translate-y-0.5;
+  }
+.btn-brand-secondary  {
+    @apply bg-secondary text-secondary-foreground focus:ring-2 focus:ring-secondary focus:ring-offset-2;
+    @apply px-6 py-3 rounded-lg font-semibold transition-all duration-300;
+    @apply shadow-md hover:shadow-lg hover:-translate-y-0.5;
+  }
+.btn-brand-accent  {
+    @apply bg-accent text-accent-foreground focus:ring-2 focus:ring-accent focus:ring-offset-2;
+    @apply px-6 py-3 rounded-lg font-semibold transition-all duration-300;
+    @apply shadow-md hover:shadow-lg hover:-translate-y-0.5;
+  }
+  
+  .btn-conversion {
+    background-color: var(--color-conversion-accent);
+    @apply text-white hover:opacity-90 focus:ring-2 focus:ring-offset-2;
+    @apply px-6 py-3 rounded-lg font-semibold transition-all duration-300;
+    @apply shadow-md hover:shadow-lg hover:-translate-y-0.5;
+    focus-ring-color: var(--color-conversion-accent);
+  }
+  
+  /* Brand Card Styles */
+.card-brand  {
+    @apply bg-card text-card-foreground rounded-xl border border-border;
+    @apply shadow-brand hover:shadow-brand-lg transition-all duration-300;
+    @apply hover:scale-105;
+  }
+.card-brand-interactive  {
+    @apply card-brand cursor-pointer;
+    @apply active:scale-100;
+  }
+  
+  /* Brand Layout Utilities */
+  .container-brand {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .section-brand {
+    @apply py-16 md:py-24 lg:py-32;
+  }
+  
+  .grid-brand-2 {
+    @apply grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12;
+  }
+  
+  .grid-brand-3 {
+    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8;
+  }
+  
+  .grid-brand-4 {
+    @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6;
+  }
+  
+  /* Animation Classes */
+  .animate-fade-in {
+    animation: fadeIn 0.6s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  }
+  
+  .animate-slide-up {
+    animation: slideUp 0.6s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  }
+  
+  .animate-scale-in {
+    animation: scaleIn 0.4s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes scaleIn {
+    from {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  
+  /* Focus and Accessibility */
+  .focus-brand {
+    @apply focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background;
+  }
+  
+  /* Scrollbar Styling */
+  .scrollbar-brand {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-primary) var(--color-muted);
+  }
+  
+  .scrollbar-brand::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  
+  .scrollbar-brand::-webkit-scrollbar-track {
+    background: var(--color-muted);
+    border-radius: 3px;
+  }
+  
+  .scrollbar-brand::-webkit-scrollbar-thumb {
+    background: var(--color-primary);
+    border-radius: 3px;
+  }
+  
+  .scrollbar-brand::-webkit-scrollbar-thumb:hover {
+    background: var(--color-primary);
+    opacity: 0.8;
+  }
+}
+
+@layer utilities {
+  /* Brand Spacing Utilities */
+  .space-brand-xs { @apply space-y-2; }
+  .space-brand-sm { @apply space-y-3; }
+  .space-brand-md { @apply space-y-4; }
+  .space-brand-lg { @apply space-y-6; }
+  .space-brand-xl { @apply space-y-8; }
+  .space-brand-2xl { @apply space-y-12; }
+  .space-brand-3xl { @apply space-y-16; }
+  
+  /* Brand Color Utilities */
+  .text-brand-navy { color: var(--color-brand-navy); }
+  .text-brand-strategic { color: var(--color-brand-strategic); }
+  .text-conversion-accent { color: var(--color-conversion-accent); }
+  .text-trust-builder { color: var(--color-trust-builder); }
+  
+  .bg-brand-navy { background-color: var(--color-brand-navy); }
+  .bg-brand-strategic { background-color: var(--color-brand-strategic); }
+  .bg-conversion-accent { background-color: var(--color-conversion-accent); }
+  .bg-trust-builder { background-color: var(--color-trust-builder); }
+  
+  .border-brand-navy { border-color: var(--color-brand-navy); }
+  .border-brand-strategic { border-color: var(--color-brand-strategic); }
+  .border-conversion-accent { border-color: var(--color-conversion-accent); }
+  .border-trust-builder { border-color: var(--color-trust-builder); }
+  
+  /* Brand Shadow Utilities */
+  .shadow-brand { box-shadow: var(--shadow-brand); }
+  .shadow-brand-lg { box-shadow: var(--shadow-brand-lg); }
+  
+  /* Brand Transition Utilities */
+  .transition-brand { transition: all var(--transition-normal); }
+  .transition-brand-fast { transition: all var(--transition-fast); }
+  .transition-brand-slow { transition: all var(--transition-slow); }
+  
+  /* Brand Hover Effects */
+  .hover-lift {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-lg;
+  }
+  
+  .hover-scale {
+    @apply transition-transform duration-300 hover:scale-105;
+  }
+  
+  .hover-glow {
+    @apply transition-all duration-300;
+  }
+  
+  .hover-glow:hover {
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+  }
+}
